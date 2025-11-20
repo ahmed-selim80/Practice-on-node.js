@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "sass": "^1.94.1",
+    "slugify": "^1.6.6"
+  },
+  "name": "node.js_practice",
+  "version": "1.0.0",
+  "description": "I'm trying to practise native node.js here also a couple of front end stuff and just refreshing my memmory a bit",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "compile:sass": "sass style/main.scss style/dist/main.css -w"
+  },
+  "author": "Ahmed Selim",
+  "license": "ISC"
+}
